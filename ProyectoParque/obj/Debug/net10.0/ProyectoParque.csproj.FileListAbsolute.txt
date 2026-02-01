@@ -1,0 +1,15 @@
+/workspaces/practica8/ProyectoParque/bin/Debug/net10.0/ProyectoParque
+/workspaces/practica8/ProyectoParque/bin/Debug/net10.0/ProyectoParque.deps.json
+/workspaces/practica8/ProyectoParque/bin/Debug/net10.0/ProyectoParque.runtimeconfig.json
+/workspaces/practica8/ProyectoParque/bin/Debug/net10.0/ProyectoParque.dll
+/workspaces/practica8/ProyectoParque/bin/Debug/net10.0/ProyectoParque.pdb
+/workspaces/practica8/ProyectoParque/obj/Debug/net10.0/ProyectoParque.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/practica8/ProyectoParque/obj/Debug/net10.0/ProyectoParque.AssemblyInfoInputs.cache
+/workspaces/practica8/ProyectoParque/obj/Debug/net10.0/ProyectoParque.AssemblyInfo.cs
+/workspaces/practica8/ProyectoParque/obj/Debug/net10.0/ProyectoParque.csproj.CoreCompileInputs.cache
+/workspaces/practica8/ProyectoParque/obj/Debug/net10.0/ProyectoParque.sourcelink.json
+/workspaces/practica8/ProyectoParque/obj/Debug/net10.0/ProyectoParque.dll
+/workspaces/practica8/ProyectoParque/obj/Debug/net10.0/refint/ProyectoParque.dll
+/workspaces/practica8/ProyectoParque/obj/Debug/net10.0/ProyectoParque.pdb
+/workspaces/practica8/ProyectoParque/obj/Debug/net10.0/ProyectoParque.genruntimeconfig.cache
+/workspaces/practica8/ProyectoParque/obj/Debug/net10.0/ref/ProyectoParque.dll
